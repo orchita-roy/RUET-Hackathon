@@ -1,0 +1,9 @@
+.git
+.venv
+__pycache__
+.pytest_cache
+*.pyc
+tmp
+tests
+*.pdf
+Night_Watch_Night_0.json
